@@ -1,0 +1,21 @@
+{
+  "name": "subtitle-generator-vercel",
+  "version": "1.0.0",
+  "description": "Creative subtitle generator deployed on Vercel",
+  "type": "module",
+  "scripts": {
+    "dev": "vercel dev",
+    "deploy": "vercel --prod"
+  },
+  "keywords": [
+    "subtitles",
+    "vercel",
+    "serverless",
+    "ai"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "vercel": "^33.0.0"
+  }
+}
